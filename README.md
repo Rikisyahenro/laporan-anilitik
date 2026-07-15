@@ -213,6 +213,7 @@ flowchart TD
 | FontAwesome | 6.4.0 | Library ikon |
 | Google Fonts | Montserrat, Outfit | Tipografi modern |
 | Vanilla CSS | - | Styling custom dashboard |
+| Horizon UI | - | Template dasar UI Dashboard |
 
  4.2 Struktur Direktori Proyek
 
@@ -315,7 +316,7 @@ Fitur toggle tema diimplementasikan dengan:
 
  4.5 Dataset
 
-Dataset `steam_games_2026.csv` berisi 1.000 game dengan kolom:
+Dataset yang digunakan dalam proyek ini bersumber dari Kaggle dengan judul "Top 1000 Steam Games (2024-2026)" yang dipublikasikan oleh Waddah Ali. Dataset `steam_games_2026.csv` ini berisi 1.000 data game dengan rincian kolom sebagai berikut:
 
 | Kolom | Deskripsi | Contoh |
 |---|---|---|
